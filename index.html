@@ -344,7 +344,7 @@ function miniLineup(s){
   return '<div class="mini">'+(s.slots||[]).map(function(x){var me=ME&&x.people.indexOf(ME)>=0;return '<div class="'+(me?'me':'')+'"><i>'+esc(shortRole(x))+'</i><b>'+(x.people.length?x.people.map(esc).join(', '):'—')+'</b></div>'}).join('')+'</div>';
 }
 function shortRole(x){return {tod:'Opening prayer',ghs:'GHS',asts:'Adult STS',ysts:'Youth STS',jcc:'Junior children',scc:'Senior children',qa:'STS summary',ip:'Intercession',ann:'Announcement',br:'Bible reading',pw:'Praise worship',ser:'Sermon',cp:'Closing prayer',op:'Opening prayer',fpw:'Praise worship',tes:'Testimony',exh:'Exhortation',pr:'Prayer',fann:'Announcement'}[x.key]||x.role}
-function statusNote(s){return s.status==='none'?'No service: '+((s.notes||[])[0]||''):s.status==='national'?'National programme: no Brussels rota.':''}
+function statusNote(s){return s.status==='none'?'No service: '+((s.notes||[])[0]||''):s.status==='national'?'National programme: no Brussels rota.':s.status==='tbc'?'To be revisited: rota not set yet.':''}
 
 /* ---------- HOME ---------- */
 function feature(s,title){
