@@ -1,0 +1,25 @@
+name: Unpack uploaded app files
+# Upload dclm-rota-files.zip through GitHub's "Add file > Upload files".
+# This unzips it into the site and removes the zip.
+on:
+  push:
+    paths:
+      - "dclm-rota-files.zip"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip and remove the zip
+        run: |
+          test -f dclm-rota-files.zip || exit 0
+          unzip -o dclm-rota-files.zip -d .
+          git rm -q dclm-rota-files.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Update app files"
+          git push
