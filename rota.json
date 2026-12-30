@@ -1,0 +1,9479 @@
+{
+ "year": 2027,
+ "generated": "2026-12-30",
+ "workers": [
+  {
+   "name": "Pastor Yemi",
+   "church": "Brussels"
+  },
+  {
+   "name": "Pastor Mark",
+   "church": "Brussels"
+  },
+  {
+   "name": "Bro Jason",
+   "church": "Brussels"
+  },
+  {
+   "name": "Bro Tosin",
+   "church": "Brussels"
+  },
+  {
+   "name": "Sis Blessing",
+   "church": "Brussels"
+  },
+  {
+   "name": "Sis Ekwutozia",
+   "church": "Brussels"
+  },
+  {
+   "name": "Sis Evelyn",
+   "church": "Brussels"
+  },
+  {
+   "name": "Bro Emmanuel",
+   "church": "Brussels"
+  },
+  {
+   "name": "Bro Gaius",
+   "church": "Leuven"
+  },
+  {
+   "name": "Bro Benjamin",
+   "church": "Leuven"
+  },
+  {
+   "name": "Sis Bolu",
+   "church": "Leuven"
+  },
+  {
+   "name": "Sis Deborah",
+   "church": "Leuven"
+  },
+  {
+   "name": "Sis Elizabeth",
+   "church": "Aalst"
+  },
+  {
+   "name": "Bro Samson",
+   "church": "Aalst"
+  },
+  {
+   "name": "Joseph",
+   "church": "Brussels youth"
+  },
+  {
+   "name": "Abigail",
+   "church": "Brussels youth"
+  },
+  {
+   "name": "Kachi",
+   "church": "Brussels youth"
+  },
+  {
+   "name": "Samuel",
+   "church": "Brussels youth"
+  },
+  {
+   "name": "Susan",
+   "church": "Brussels youth"
+  },
+  {
+   "name": "Michelle",
+   "church": "Brussels youth"
+  },
+  {
+   "name": "Alpha",
+   "church": "Brussels youth"
+  },
+  {
+   "name": "Elizabeth",
+   "church": "Brussels youth"
+  },
+  {
+   "name": "Serena",
+   "church": "Brussels youth"
+  }
+ ],
+ "services": [
+  {
+   "date": "2027-01-01",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Arise and Grow: Praying In a Year of All-Round Growth",
+    "topic": "Arise, Take Root, Bear Fruit",
+    "text": "Isaiah 37:31",
+    "focus": "Open the year by laying hold of God's promise: the remnant shall again take root downward and bear fruit upward. Growth in 2027 begins on our knees."
+   }
+  },
+  {
+   "date": "2027-01-03",
+   "kind": "sunday",
+   "place": "National",
+   "title": "Sunday Worship Service",
+   "occasion": "First Sunday of the year; National Combined Service",
+   "notes": [
+    "National Combined Service: roles are set by the national programme, so no Brussels rota is drafted. Ask the pastor if Brussels workers serve."
+   ],
+   "slots": [],
+   "info": {
+    "hymn": "GHS 179 Higher Ground",
+    "sts": "Concern for Believers' Spiritual Growth (special growth STS)",
+    "stsText": "1 Thessalonians 3:1-13"
+   },
+   "status": "national"
+  },
+  {
+   "date": "2027-01-08",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Samson"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Samson"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Arise and Grow: Praying In a Year of All-Round Growth",
+    "topic": "All Things That Pertain to Life and Godliness",
+    "text": "2 Peter 1:3-4",
+    "focus": "God has already provided everything we need to grow. Unbelief, not lack, keeps believers small; tonight we take hold of His provision by faith."
+   }
+  },
+  {
+   "date": "2027-01-10",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Joseph"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 178 Fill My Cup, Lord",
+    "sts": "L-142 Controversy Concerning Jesus",
+    "stsText": "John 7:1-53"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-01-15",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Benjamin"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Benjamin"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Arise and Grow: Praying In a Year of All-Round Growth",
+    "topic": "I Press Toward the Mark",
+    "text": "Philippians 3:12-14",
+    "focus": "Revival starts with a whole-hearted decision. Paul forgot what was behind and reached forward; we ask God to set our hearts on fire for continuous growth."
+   }
+  },
+  {
+   "date": "2027-01-17",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Abigail"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 180 Since the Son Hath Made Me Free",
+    "sts": "L-143 The Source of True Freedom",
+    "stsText": "John 8:1-59"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-01-22",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [
+    "National Prayer Vigil (online) the same evening: confirm whether it replaces this meeting."
+   ],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Gaius"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Gaius"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Arise and Grow: Praying In a Year of All-Round Growth",
+    "topic": "Lay Aside Every Weight",
+    "text": "Hebrews 12:1-2, 15",
+    "focus": "Weights and besetting sins slow the runner. We bring them to the Lord honestly and pray them out by the power of the cross."
+   }
+  },
+  {
+   "date": "2027-01-24",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "",
+   "notes": [
+    "Pastor Yemi in Aalst (away from Brussels)."
+   ],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Kachi"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Mark"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 46 A Christian Home",
+    "sts": "L-144 Sanctity of Life and Family Values",
+    "stsText": "Deuteronomy 21:1-23; 22:1-30"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-01-29",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Samson"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Samson"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Arise and Grow: Praying In a Year of All-Round Growth",
+    "topic": "Daniel Purposed in His Heart",
+    "text": "Daniel 1:8",
+    "focus": "Growth is intentional. As we prepare for Commitment Sunday, we ask God for settled hearts that will keep what we promise Him."
+   }
+  },
+  {
+   "date": "2027-01-31",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "Commitment Sunday",
+   "notes": [],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Samuel"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 189 Take Time to Be Holy",
+    "sts": "L-145 Miscellaneous Laws",
+    "stsText": "Deuteronomy chapters 23 to 25"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-02-05",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Return and Be Rooted: Praying Through to a Clean Heart",
+    "topic": "Ye Have Compassed This Mountain Long Enough",
+    "text": "Deuteronomy 1:6; 2:3",
+    "focus": "God moved Israel on from years of going round in circles. Tonight we pray against stagnation, defeat and retrogression and ask Him to move us forward."
+   }
+  },
+  {
+   "date": "2027-02-07",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "Fasting & Prayer (PUSSH)",
+   "notes": [
+    "Fasting & Prayer Sunday: most of the service is given to prayer."
+   ],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Susan"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 85 Give of Your Best to the Master",
+    "sts": "L-146 First Fruits and Tithes",
+    "stsText": "Deuteronomy 26:1-19"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-02-12",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Benjamin"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Benjamin"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Return and Be Rooted: Praying Through to a Clean Heart",
+    "topic": "Turn Us Again, O Lord",
+    "text": "Psalm 80:19; Acts 3:19",
+    "focus": "Times of refreshing come after true repentance. We pray for deep conviction, genuine repentance and the new birth in every heart."
+   }
+  },
+  {
+   "date": "2027-02-14",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Michelle"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 43 Trust and Obey",
+    "sts": "L-147 Blessings and Curses",
+    "stsText": "Deuteronomy chapters 27 to 30"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-02-19",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Gaius"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Gaius"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Return and Be Rooted: Praying Through to a Clean Heart",
+    "topic": "A Conscience Void of Offence",
+    "text": "Acts 24:16",
+    "focus": "Paul exercised himself to keep a clear conscience before God and men. Restitution clears the pathway for growth; we ask for courage to put things right."
+   }
+  },
+  {
+   "date": "2027-02-21",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Alpha"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 9 Great Is Thy Faithfulness",
+    "sts": "L-148 Moses’ Farewell Charge and Song",
+    "stsText": "Deuteronomy 31:1-30; 32:1-52"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-02-26",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [
+    "Family Vigil in the prayer cells the same evening: confirm whether it replaces this meeting."
+   ],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Samson"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Samson"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Return and Be Rooted: Praying Through to a Clean Heart",
+    "topic": "Create in Me a Clean Heart",
+    "text": "Psalm 51:10; 1 Thessalonians 5:23",
+    "focus": "God wants a clean heart, not only clean conduct. We hunger for entire sanctification and the crucifixion of the old man."
+   }
+  },
+  {
+   "date": "2027-02-28",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "Pulpit Exchange Sunday",
+   "notes": [
+    "Pulpit Exchange Sunday: Pastor Momoh preaches in Brussels."
+   ],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Momoh (Pulpit Exchange)"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Elizabeth"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Momoh (Pulpit Exchange)"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Momoh (Pulpit Exchange)"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 143 The End of the Road",
+    "sts": "L-149 The Blessing of the Tribes and Death of Moses",
+    "stsText": "Deuteronomy 33:1-29; 34:1-12"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-03-05",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Tarrying at His Feet: Reviving the Secret Place",
+    "topic": "As for Me and My House",
+    "text": "Joshua 24:15; Psalm 128:1-4",
+    "focus": "Before Sunday's family service and fast, we pray that every home will be built on God's blueprint and serve the Lord together."
+   }
+  },
+  {
+   "date": "2027-03-07",
+   "kind": "sunday",
+   "place": "National",
+   "title": "Sunday Worship Service",
+   "occasion": "Fasting & Prayer (PUSSH); Family Service (National Hybrid Combined Service)",
+   "notes": [
+    "National Hybrid Combined Service (family service): roles are set by the national programme, so no Brussels rota is drafted. Ask the pastor if Brussels workers serve."
+   ],
+   "slots": [],
+   "info": {
+    "hymn": "GHS 217 O Perfect Love, All Human Thought Transcending",
+    "sts": "Heirs Together of the Grace of Life (special family STS)",
+    "stsText": "1 Peter 3:1-12"
+   },
+   "status": "national"
+  },
+  {
+   "date": "2027-03-12",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Benjamin"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Benjamin"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Tarrying at His Feet: Reviving the Secret Place",
+    "topic": "Lord, Open Our Eyes",
+    "text": "2 Kings 6:17; Psalm 119:18",
+    "focus": "Elisha's servant saw the enemy; Elisha saw the chariots of fire. We pray for opened eyes to see God's purposes and provision."
+   }
+  },
+  {
+   "date": "2027-03-14",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Serena"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 243 Standing on the Promises",
+    "sts": "L-150 Joshua Assumes Leadership",
+    "stsText": "Joshua 1:1-18"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-03-19",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [
+    "Family Vigil in the prayer cells the same evening: confirm whether it replaces this meeting."
+   ],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Gaius"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Gaius"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Tarrying at His Feet: Reviving the Secret Place",
+    "topic": "Mary Hath Chosen That Good Part",
+    "text": "Luke 10:38-42",
+    "focus": "Busy service cannot replace time at Jesus' feet. We pray for a revived devotional life of the Word, prayer and fasting."
+   }
+  },
+  {
+   "date": "2027-03-21",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "Palm Sunday",
+   "notes": [
+    "Pastor Yemi in Aalst (away from Brussels)."
+   ],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Joseph"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Bro Jason"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 210 Open My Eyes That I May See",
+    "sts": "L-151 The Light of the World",
+    "stsText": "John 9:1-41"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-03-28",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "Easter Sunday; Easter Retreat",
+   "notes": [
+    "Easter retreat (separate programme)"
+   ],
+   "slots": [],
+   "info": {
+    "hymn": "",
+    "sts": "Easter Retreat (separate programme; no sermon or STS)",
+    "stsText": ""
+   },
+   "status": "none"
+  },
+  {
+   "date": "2027-04-02",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Lord, Give Us Souls: Praying Fire into Our Witness",
+    "topic": "As Soon as Zion Travailed",
+    "text": "Isaiah 66:8; Romans 10:1",
+    "focus": "Zion brought forth children when she travailed. We pray for a burden for souls and intercede for unsaved people by name."
+   }
+  },
+  {
+   "date": "2027-04-04",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "Fasting & Prayer (PUSSH)",
+   "notes": [
+    "Fasting & Prayer Sunday: most of the service is given to prayer."
+   ],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Abigail"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 68 Saviour, Like a Shepherd Lead Us",
+    "sts": "L-152 Jesus: The Good Shepherd",
+    "stsText": "John 10:1-42"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-04-09",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Samson"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Samson"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Lord, Give Us Souls: Praying Fire into Our Witness",
+    "topic": "Let Your Light So Shine",
+    "text": "Matthew 5:16; Philippians 2:15",
+    "focus": "Our lives are the first sermon people hear. We pray for consistent, shining lives that draw others to Christ."
+   }
+  },
+  {
+   "date": "2027-04-11",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Kachi"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 19 Christ Jesus Hath the Power",
+    "sts": "L-153 Jesus: The Resurrection and the Life",
+    "stsText": "John 11:1-57"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-04-16",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [
+    "National Prayer Vigil (online) the same evening: confirm whether it replaces this meeting."
+   ],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Benjamin"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Benjamin"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Lord, Give Us Souls: Praying Fire into Our Witness",
+    "topic": "Go Home to Thy Friends",
+    "text": "Mark 5:19; Acts 4:20",
+    "focus": "The delivered man went home and told what the Lord had done. We pray for boldness and open doors to share the gospel in our own networks."
+   }
+  },
+  {
+   "date": "2027-04-18",
+   "kind": "sunday",
+   "place": "Brussels + Leuven",
+   "title": "Sunday Worship Service",
+   "occasion": "",
+   "notes": [
+    "Regional Combined Service: Brussels and Leuven together."
+   ],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Benjamin"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Gaius"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Samuel"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 81 Lead Me to Calvary",
+    "sts": "L-154 Christ Foretells His Passion",
+    "stsText": "John 12:1-50"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-04-23",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Gaius"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Gaius"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Lord, Give Us Souls: Praying Fire into Our Witness",
+    "topic": "Feed My Lambs",
+    "text": "John 21:15-17; Acts 14:21-22",
+    "focus": "Winning souls is not complete until they are established. We pray for new converts and for workers who will follow them up."
+   }
+  },
+  {
+   "date": "2027-04-25",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "",
+   "notes": [
+    "Pastor Yemi in Turnhout (away from Brussels)."
+   ],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Susan"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Mark"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 218 Love Divine, All Loves Excelling",
+    "sts": "L-155 Christ Demonstrates Humility",
+    "stsText": "John 13:1-17"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-04-30",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Lord, Give Us Souls: Praying Fire into Our Witness",
+    "topic": "Thou Shalt Be Saved, and Thy House",
+    "text": "Acts 16:31",
+    "focus": "God's plan of salvation reaches whole households. Before Sunday's fasting and prayer for our homes, we claim our families for Christ."
+   }
+  },
+  {
+   "date": "2027-05-02",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "Fasting & Prayer (PUSSH)",
+   "notes": [
+    "Fasting & Prayer Sunday: most of the service is given to prayer."
+   ],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Michelle"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 89 O Jesus, I Have Promised",
+    "sts": "L-156 Jesus Predicts His Betrayal",
+    "stsText": "John 13:18-38"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-05-07",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Except the Lord Build: Praying Over Our Homes and Our Work",
+    "topic": "Can Two Walk Together?",
+    "text": "Amos 3:3; Ephesians 5:21",
+    "focus": "Homes grow when husbands, wives and children walk together in agreement under God. We also honour mothers this weekend."
+   }
+  },
+  {
+   "date": "2027-05-09",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "Mothers' Day",
+   "notes": [],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Alpha"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 27 I Am Bound for Canaan",
+    "sts": "L-157 Preparation for the Conquest of Canaan",
+    "stsText": "Joshua chapters 2 to 5"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-05-14",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Except the Lord Build: Praying Over Our Homes and Our Work",
+    "topic": "The Promise Is unto You and Your Children",
+    "text": "Acts 2:38-39",
+    "focus": "The Pentecostal promise is for our families. On the eve of Pentecost Sunday we tarry for Spirit-filled homes."
+   }
+  },
+  {
+   "date": "2027-05-16",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "Pentecost Sunday",
+   "notes": [],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Elizabeth"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 99 There Is Victory Within My Soul",
+    "sts": "L-158 The Fall of Jericho",
+    "stsText": "Joshua 6:1-27"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-05-21",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Samson"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Samson"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Except the Lord Build: Praying Over Our Homes and Our Work",
+    "topic": "The Lord Shall Supply",
+    "text": "Philippians 4:19; Deuteronomy 8:18",
+    "focus": "God gives power to get wealth and supplies every need. We pray for godly financial management and provision in our homes."
+   }
+  },
+  {
+   "date": "2027-05-23",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "Pulpit Exchange Sunday",
+   "notes": [
+    "Pulpit Exchange Sunday: Pastor Banjo preaches in Brussels."
+   ],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Banjo (Pulpit Exchange)"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Serena"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Banjo (Pulpit Exchange)"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Banjo (Pulpit Exchange)"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 205 Have You Counted the Cost?",
+    "sts": "L-159 The Sin of Achan and Destruction of Ai",
+    "stsText": "Joshua 7:1-26; 8:1-35"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-05-28",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [
+    "Family Vigil in the prayer cells the same evening: confirm whether it replaces this meeting."
+   ],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Except the Lord Build: Praying Over Our Homes and Our Work",
+    "topic": "Peace, Be Still",
+    "text": "Mark 4:39; Matthew 7:24-25",
+    "focus": "Storms come to every home, but a house on the Rock stands. We pray for families going through storms before Sunday's family service."
+   }
+  },
+  {
+   "date": "2027-05-30",
+   "kind": "sunday",
+   "place": "National",
+   "title": "Sunday Worship Service",
+   "occasion": "Family Service",
+   "notes": [
+    "National Hybrid Combined Service (family service): roles are set by the national programme, so no Brussels rota is drafted. Ask the pastor if Brussels workers serve."
+   ],
+   "slots": [],
+   "info": {
+    "hymn": "GHS 96 Peace! Be Still",
+    "sts": "Christ in the Boat: Facing Life's Storms Together (special family STS)",
+    "stsText": "Mark 4:35-41"
+   },
+   "status": "national"
+  },
+  {
+   "date": "2027-06-04",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Arise, Possess the Land: Praying Into Our Inheritance",
+    "topic": "Ask Counsel at the Mouth of the LORD",
+    "text": "Joshua 9:14; Proverbs 3:5-6",
+    "focus": "Israel was deceived because they did not ask the Lord. We pray for divine guidance in every decision and discernment against deception."
+   }
+  },
+  {
+   "date": "2027-06-06",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "Fasting & Prayer (PUSSH)",
+   "notes": [
+    "Fasting & Prayer Sunday: most of the service is given to prayer."
+   ],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Joseph"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 166 Did You Think to Pray?",
+    "sts": "L-160 Deception of the Gibeonites",
+    "stsText": "Joshua 9:1-27"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-06-11",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Benjamin"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Benjamin"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Arise, Possess the Land: Praying Into Our Inheritance",
+    "topic": "The LORD Your God Fighteth for You",
+    "text": "Joshua 23:10; Exodus 14:14",
+    "focus": "The Lord fought for Israel. We pray for fathers who lead from the front and for the couples' retreat tomorrow."
+   }
+  },
+  {
+   "date": "2027-06-13",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "Fathers' Day",
+   "notes": [],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Abigail"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 100 Christ, Our Mighty Captain",
+    "sts": "L-161 Conquest of the Kings of Canaan",
+    "stsText": "Joshua chapters 10 to 12"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-06-18",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Gaius"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Gaius"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Arise, Possess the Land: Praying Into Our Inheritance",
+    "topic": "Give Me This Mountain",
+    "text": "Joshua 14:12",
+    "focus": "At 85, Caleb still asked for his mountain because he wholly followed the Lord. We pray for wholehearted faith that possesses God's promises."
+   }
+  },
+  {
+   "date": "2027-06-20",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "",
+   "notes": [
+    "Pastor Yemi in Aalst (away from Brussels)."
+   ],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Kachi"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Bro Jason"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 28 I’m Living in Canaan",
+    "sts": "L-162 Description and Division of Canaan",
+    "stsText": "Joshua chapters 13 to 21"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-06-25",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [
+    "Family Vigil in the prayer cells the same evening: confirm whether it replaces this meeting."
+   ],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Arise, Possess the Land: Praying Into Our Inheritance",
+    "topic": "That Your Children May Know",
+    "text": "Joshua 4:6-7; Psalm 78:4",
+    "focus": "Altars of witness tell the next generation what God has done. At mid-year we give thanks and pray for our children and youth."
+   }
+  },
+  {
+   "date": "2027-06-27",
+   "kind": "sunday",
+   "place": "National",
+   "title": "Sunday Worship Service",
+   "occasion": "National Combined Service; Children's Day",
+   "notes": [
+    "National Combined Service & Children's Day: roles are set by the national programme, so no Brussels rota is drafted. Ask the pastor if Brussels workers serve."
+   ],
+   "slots": [],
+   "info": {
+    "hymn": "GHS 232 Blest Be the Tie That Binds",
+    "sts": "L-163 The Altar of Testimony",
+    "stsText": "Joshua 22:1-34"
+   },
+   "status": "national"
+  },
+  {
+   "date": "2027-07-02",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Abide and Overflow: Praying from Union with Christ",
+    "topic": "Let Not Your Heart Be Troubled",
+    "text": "John 14:1-6",
+    "focus": "Christ is the Way, the Truth and the Life, the source and goal of all growth. We bring our troubled hearts to Him and prepare for the fast."
+   }
+  },
+  {
+   "date": "2027-07-04",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "Fasting & Prayer (PUSSH)",
+   "notes": [
+    "Fasting & Prayer Sunday: most of the service is given to prayer."
+   ],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Samuel"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 20 The Way, the Truth, the Life",
+    "sts": "L-164 The Way, The Truth and The Life",
+    "stsText": "John 14:1-14"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-07-09",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Abide and Overflow: Praying from Union with Christ",
+    "topic": "He Shall Teach You All Things",
+    "text": "John 14:26; 16:13",
+    "focus": "The Comforter teaches, reminds and guides. We pray for the Spirit's leading in our lives and for the children's summer Bible club this week."
+   }
+  },
+  {
+   "date": "2027-07-11",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Susan"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 235 The Holy Spirit’s Power",
+    "sts": "L-165 The Promise and Ministry of The Comforter",
+    "stsText": "John 14:15-31; 16:1-33"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-07-16",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Abide and Overflow: Praying from Union with Christ",
+    "topic": "Without Me Ye Can Do Nothing",
+    "text": "John 15:5, 7",
+    "focus": "Fruit and answered prayer flow from abiding in Christ. We ask Him to deepen our union with Him and to prune what hinders fruit."
+   }
+  },
+  {
+   "date": "2027-07-18",
+   "kind": "sunday",
+   "place": "Brussels + Leuven",
+   "title": "Sunday Worship Service",
+   "occasion": "",
+   "notes": [
+    "Regional Combined Service: Brussels and Leuven together."
+   ],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Gaius"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Benjamin"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Michelle"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 34 Constantly Abiding",
+    "sts": "L-166 The True Vine",
+    "stsText": "John 15:1-27"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-07-23",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Samson"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Samson"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Abide and Overflow: Praying from Union with Christ",
+    "topic": "That They May Be One",
+    "text": "John 17:15-21",
+    "focus": "Christ prayed that His church would be kept, sanctified and one. We join His prayer for the church."
+   }
+  },
+  {
+   "date": "2027-07-25",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "",
+   "notes": [
+    "Pastor Yemi in Aalst (away from Brussels)."
+   ],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Alpha"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Mark"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 242 A Good High Priest Is Come",
+    "sts": "L-167 Christ Intercedes for the Church",
+    "stsText": "John 17:1-26"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-07-30",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [
+    "Family Vigil in the prayer cells the same evening: confirm whether it replaces this meeting."
+   ],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Abide and Overflow: Praying from Union with Christ",
+    "topic": "It Is Finished",
+    "text": "John 19:30; Colossians 2:14",
+    "focus": "Christ's finished work is the ground of every blessing. As we prepare for the fast, we appropriate forgiveness, healing and victory through the cross."
+   }
+  },
+  {
+   "date": "2027-08-01",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "Fasting & Prayer (PUSSH)",
+   "notes": [
+    "Fasting & Prayer Sunday: most of the service is given to prayer."
+   ],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Elizabeth"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 247 ’Tis Finished, the Messiah Dies",
+    "sts": "L-168 The Passion of Christ",
+    "stsText": "John 18:1-40; 19:1-42"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-08-06",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Restore Us, O Lord: Praying Back to Full Obedience",
+    "topic": "Restore unto Me the Joy of Thy Salvation",
+    "text": "Psalm 51:12; John 21:15-17",
+    "focus": "Jesus restored Peter after his failure. We pray for backsliders, the discouraged and all who have lost their first love."
+   }
+  },
+  {
+   "date": "2027-08-08",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Serena"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 128 Victory in Jesus",
+    "sts": "L-169 The Resurrection and Appearances of Christ",
+    "stsText": "John 20:1-31; 21:1-25"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-08-13",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Benjamin"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Benjamin"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Restore Us, O Lord: Praying Back to Full Obedience",
+    "topic": "How Long Halt Ye Between Two Opinions?",
+    "text": "1 Kings 18:21; Joshua 24:15",
+    "focus": "Elijah called Israel to decide. We pray for settled, decisive hearts that choose the Lord fully."
+   }
+  },
+  {
+   "date": "2027-08-15",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Joseph"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 77 I Have Decided to Follow Jesus",
+    "sts": "L-170 Joshua’s Farewell Address and Death",
+    "stsText": "Joshua 23:1-16; 24:1-33"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-08-20",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Gaius"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Gaius"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Restore Us, O Lord: Praying Back to Full Obedience",
+    "topic": "Whatsoever He Saith unto You, Do It",
+    "text": "John 2:5; 1 Samuel 15:22",
+    "focus": "Partial obedience stunts growth. We pray for full obedience and deliverance from compromise."
+   }
+  },
+  {
+   "date": "2027-08-22",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "",
+   "notes": [
+    "Pastor Yemi in Aalst (away from Brussels)."
+   ],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Abigail"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Bro Jason"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 47 Just Obey",
+    "sts": "L-171 Consequence of Israel’s Partial Obedience",
+    "stsText": "Judges 1:1-36; 2:1-23"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-08-27",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [
+    "Family Vigil in the prayer cells the same evening: confirm whether it replaces this meeting."
+   ],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Restore Us, O Lord: Praying Back to Full Obedience",
+    "topic": "Here Am I; Send Me",
+    "text": "Judges 5:2; Isaiah 6:8",
+    "focus": "The people willingly offered themselves and God gave victory. We pray for willing hearts and zealous workers."
+   }
+  },
+  {
+   "date": "2027-08-29",
+   "kind": "sunday",
+   "place": "National",
+   "title": "Sunday Worship Service",
+   "occasion": "National Combined Service",
+   "notes": [
+    "National Combined Service: roles are set by the national programme, so no Brussels rota is drafted. Ask the pastor if Brussels workers serve."
+   ],
+   "slots": [],
+   "info": {
+    "hymn": "GHS 233 Stand Up, Stand Up for Jesus",
+    "sts": "L-172 Emergence of Judges and Exploits of Deborah and Barak",
+    "stsText": "Judges chapters 3 to 5"
+   },
+   "status": "national"
+  },
+  {
+   "date": "2027-09-03",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Mighty Men of Valour: Praying for Character That Lasts",
+    "topic": "Train Up a Child",
+    "text": "Proverbs 22:6; Deuteronomy 6:6-7",
+    "focus": "Parents raise godly seed intentionally. As the school year begins and we prepare for Sunday's fast and family service, we pray for parents, children and young people."
+   }
+  },
+  {
+   "date": "2027-09-05",
+   "kind": "sunday",
+   "place": "National",
+   "title": "Sunday Worship Service",
+   "occasion": "Fasting & Prayer (PUSSH); Family Service (National Hybrid Combined Service)",
+   "notes": [
+    "National Hybrid Combined Service (family service): roles are set by the national programme, so no Brussels rota is drafted. Ask the pastor if Brussels workers serve."
+   ],
+   "slots": [],
+   "info": {
+    "hymn": "GHS 135 Tell Me the Old, Old Story",
+    "sts": "Our Calling to Biblical Parenting (special family STS)",
+    "stsText": "Psalm 78:1-8"
+   },
+   "status": "national"
+  },
+  {
+   "date": "2027-09-10",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Mighty Men of Valour: Praying for Character That Lasts",
+    "topic": "The LORD Is with Thee, Thou Mighty Man of Valour",
+    "text": "Judges 6:12-14",
+    "focus": "God called fearful Gideon a mighty man of valour. We pray against insecurity and for everyone to rise into their calling."
+   }
+  },
+  {
+   "date": "2027-09-12",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Kachi"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 59 Little Is Much When God Is in It",
+    "sts": "L-173 The Call and Ministry of Gideon",
+    "stsText": "Judges chapters 6 to 8"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-09-17",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Mighty Men of Valour: Praying for Character That Lasts",
+    "topic": "Seekest Thou Great Things for Thyself?",
+    "text": "Jeremiah 45:5; Philippians 2:3",
+    "focus": "Abimelech's selfish ambition destroyed him. We pray for deliverance from selfish ambition and for godly ambition that serves others."
+   }
+  },
+  {
+   "date": "2027-09-19",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Samuel"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 192 O for a Heart to Praise My God",
+    "sts": "L-174 The Conspiracy of Abimelech",
+    "stsText": "Judges 9:1-57"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-09-24",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [
+    "Family Vigil in the prayer cells the same evening: confirm whether it replaces this meeting."
+   ],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Samson"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Samson"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Mighty Men of Valour: Praying for Character That Lasts",
+    "topic": "He Raiseth Up the Poor out of the Dust",
+    "text": "Psalm 113:7-8",
+    "focus": "Jephthah was rejected by men and raised by God. We pray that no painful background will limit anyone's destiny in God."
+   }
+  },
+  {
+   "date": "2027-09-26",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "",
+   "notes": [
+    "Pastor Yemi in Turnhout (away from Brussels)."
+   ],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Susan"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Mark"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 87 Take My Life",
+    "sts": "L-175 Jephthah’s Vow and Victory",
+    "stsText": "Judges chapters 10 to 12"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-10-01",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Endued with Power: Tarrying for Fresh Fire",
+    "topic": "He Wist Not That the LORD Was Departed",
+    "text": "Judges 16:20; 1 Corinthians 9:27",
+    "focus": "Samson was gifted but undisciplined. We pray for self-control and for grace to keep the anointing. We also prepare for the fast."
+   }
+  },
+  {
+   "date": "2027-10-03",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "Fasting & Prayer (PUSSH)",
+   "notes": [
+    "Fasting & Prayer Sunday: most of the service is given to prayer."
+   ],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Michelle"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 6 Yield Not to Temptation",
+    "sts": "L-176 The Rise and Fall of Samson",
+    "stsText": "Judges chapters 13 to 16"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-10-08",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Endued with Power: Tarrying for Fresh Fire",
+    "topic": "They Continued with One Accord in Prayer",
+    "text": "Acts 1:14",
+    "focus": "The disciples prepared for Pentecost in united prayer. We pray with one accord for a fresh visitation."
+   }
+  },
+  {
+   "date": "2027-10-10",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Alpha"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 234 O Lord, “With One Accord”",
+    "sts": "L-177 Preparation for the Spirit’s Descent",
+    "stsText": "Acts 1:1-26"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-10-15",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [
+    "National Prayer Vigil (online) the same evening: confirm whether it replaces this meeting."
+   ],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Benjamin"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Benjamin"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Endued with Power: Tarrying for Fresh Fire",
+    "topic": "Ye Shall Receive Power",
+    "text": "Acts 1:8; Luke 11:13",
+    "focus": "The Father gives the Holy Spirit to those who ask. We tarry for sanctified believers to be baptized with the Holy Ghost."
+   }
+  },
+  {
+   "date": "2027-10-17",
+   "kind": "sunday",
+   "place": "Brussels + Leuven",
+   "title": "Sunday Worship Service",
+   "occasion": "",
+   "notes": [
+    "Regional Combined Service: Brussels and Leuven together."
+   ],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Benjamin"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Gaius"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Elizabeth"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 150 Pentecostal Power",
+    "sts": "L-178 Baptism with the Holy Ghost",
+    "stsText": "Acts 2:1-47"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-10-22",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Gaius"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Gaius"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Endued with Power: Tarrying for Fresh Fire",
+    "topic": "By His Stripes Ye Were Healed",
+    "text": "1 Peter 2:24; Acts 3:16",
+    "focus": "Faith in Jesus' name made the lame man whole. We pray for the sick and for faith to receive healing."
+   }
+  },
+  {
+   "date": "2027-10-24",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "Pulpit Exchange Sunday",
+   "notes": [
+    "Pulpit Exchange Sunday: Pastor Momoh preaches in Brussels."
+   ],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Momoh (Pulpit Exchange)"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Serena"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Momoh (Pulpit Exchange)"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Momoh (Pulpit Exchange)"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 103 He Healed Them All",
+    "sts": "L-179 Healing of the Cripple",
+    "stsText": "Acts 3:1-26"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-10-29",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Endued with Power: Tarrying for Fresh Fire",
+    "topic": "Grant unto Thy Servants Boldness",
+    "text": "Acts 4:29-31",
+    "focus": "The early church prayed for boldness, and the place was shaken. We pray for bold witness and signs following."
+   }
+  },
+  {
+   "date": "2027-10-31",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Joseph"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 105 I’ll Tell the World",
+    "sts": "L-180 Peter and John Before the Jewish Council",
+    "stsText": "Acts 4:1-37"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-11-05",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Keep Thy Heart: Praying Against Drift and Decline",
+    "topic": "Search Me, O God",
+    "text": "Psalm 139:23-24; Proverbs 4:23",
+    "focus": "Ananias and Sapphira hid a leak that destroyed them. We invite God to search our hearts and prepare for the fast."
+   }
+  },
+  {
+   "date": "2027-11-07",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "Fasting & Prayer (PUSSH)",
+   "notes": [
+    "Fasting & Prayer Sunday: most of the service is given to prayer."
+   ],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Abigail"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 185 The Thing My God Doth Hate",
+    "sts": "L-181 Hypocrisy of Ananias and Sapphira",
+    "stsText": "Acts 5:1-11"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-11-12",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Keep Thy Heart: Praying Against Drift and Decline",
+    "topic": "We Ought to Obey God Rather than Men",
+    "text": "Acts 5:29",
+    "focus": "The apostles grew under pressure. We pray for courage to obey God at any cost and for the persecuted church."
+   }
+  },
+  {
+   "date": "2027-11-14",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Kachi"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 78 Faith of Our Fathers",
+    "sts": "L-182 Persecution of the Apostles",
+    "stsText": "Acts 5:12-42"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-11-19",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [
+    "Pastors' Retreat (19-20 Nov): pastors are away."
+   ],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Keep Thy Heart: Praying Against Drift and Decline",
+    "topic": "Forgiving One Another",
+    "text": "Colossians 3:13-15",
+    "focus": "Peace rules in homes where people forgive as Christ forgave. We pray for reconciliation before Sunday's family service."
+   }
+  },
+  {
+   "date": "2027-11-21",
+   "kind": "sunday",
+   "place": "National",
+   "title": "Sunday Worship Service",
+   "occasion": "Family Service (National Hybrid Combined Service)",
+   "notes": [
+    "National Hybrid Combined Service (family service): roles are set by the national programme, so no Brussels rota is drafted. Ask the pastor if Brussels workers serve."
+   ],
+   "slots": [],
+   "info": {
+    "hymn": "GHS 237 Peace! Perfect Peace!",
+    "sts": "Forgiveness and Reconciliation in the Family (special family STS)",
+    "stsText": "Matthew 18:15-35"
+   },
+   "status": "national"
+  },
+  {
+   "date": "2027-11-26",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [
+    "Family Vigil in the prayer cells the same evening: confirm whether it replaces this meeting."
+   ],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Samson"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Samson"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Keep Thy Heart: Praying Against Drift and Decline",
+    "topic": "Lest at Any Time We Should Let Them Slip",
+    "text": "Hebrews 2:1; Revelation 2:4-5",
+    "focus": "Drift is slow and silent. We pray for watchfulness and a return to first works."
+   }
+  },
+  {
+   "date": "2027-11-28",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "",
+   "notes": [
+    "Pastor Yemi in Aalst (away from Brussels)."
+   ],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Samuel"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Mark"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 86 Nothing Between",
+    "sts": "L-183 Dan Drifts into Idolatry",
+    "stsText": "Judges 17:1-13; 18:1-31"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-12-03",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Under His Wings: Praying for Favour and Fresh Joy",
+    "topic": "Be Not Conformed to This World",
+    "text": "Romans 12:1-2; Philippians 2:15",
+    "focus": "Gibeah shows how far a society can fall. We pray to stay holy in a corrupt generation and to shine as lights."
+   }
+  },
+  {
+   "date": "2027-12-05",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "Fasting & Prayer (PUSSH)",
+   "notes": [
+    "Fasting & Prayer Sunday: most of the service is given to prayer.",
+    "Pastor Yemi in Gent (away from Brussels)."
+   ],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Susan"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Bro Jason"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 190 Called Unto Holiness",
+    "sts": "L-184 Moral Perversion in Gibeah and Punishment of Benjamin",
+    "stsText": "Judges chapters 19 to 21"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-12-10",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Deborah"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Elizabeth"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Bolu"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Under His Wings: Praying for Favour and Fresh Joy",
+    "topic": "Thy God Shall Be My God",
+    "text": "Ruth 1:16-17",
+    "focus": "Naomi went to Moab in a famine; Ruth chose Bethlehem and Naomi's God. We pray for right decisions in hard times and prepare for the fast."
+   }
+  },
+  {
+   "date": "2027-12-12",
+   "kind": "sunday",
+   "place": "National",
+   "title": "Sunday Worship Service",
+   "occasion": "National Combined Service",
+   "notes": [
+    "National Combined Service: roles are set by the national programme, so no Brussels rota is drafted. Ask the pastor if Brussels workers serve."
+   ],
+   "slots": [],
+   "info": {
+    "hymn": "GHS 29 I Know Who Holds Tomorrow",
+    "sts": "L-185 Decisions in Adversities",
+    "stsText": "Ruth 1:1-22"
+   },
+   "status": "national"
+  },
+  {
+   "date": "2027-12-17",
+   "kind": "friday",
+   "place": "Brussels, Aalst & Leuven",
+   "title": "Friday Prayer Meeting",
+   "occasion": "",
+   "notes": [
+    "Family Vigil in the prayer cells the same evening: confirm whether it replaces this meeting."
+   ],
+   "slots": [
+    {
+     "key": "op",
+     "role": "Opening Prayer",
+     "start": "19:00",
+     "end": "19:05",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "fpw",
+     "role": "Praise Worship",
+     "start": "19:05",
+     "end": "19:15",
+     "people": [
+      "Sis Blessing"
+     ]
+    },
+    {
+     "key": "tes",
+     "role": "Testimony",
+     "start": "19:15",
+     "end": "19:25",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "exh",
+     "role": "Short Exhortation",
+     "start": "19:25",
+     "end": "19:35",
+     "people": [
+      "Bro Benjamin"
+     ]
+    },
+    {
+     "key": "pr",
+     "role": "Prayer",
+     "start": "19:35",
+     "end": "20:10",
+     "people": [
+      "Bro Benjamin"
+     ]
+    },
+    {
+     "key": "fann",
+     "role": "Announcement",
+     "start": "20:10",
+     "end": "20:15",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "status": "rota",
+   "info": {
+    "theme": "Under His Wings: Praying for Favour and Fresh Joy",
+    "topic": "Under Whose Wings Thou Art Come to Trust",
+    "text": "Ruth 2:12",
+    "focus": "Ruth found favour and rest under the wings of the God of Israel. At Christmas we thank God for our Kinsman-Redeemer and pray for favour and fresh joy."
+   }
+  },
+  {
+   "date": "2027-12-19",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "Thanksgiving Service; Christmas Sunday",
+   "notes": [],
+   "slots": [
+    {
+     "key": "tod",
+     "role": "Time of Dominion (opening prayer)",
+     "start": "09:30",
+     "end": "09:55",
+     "people": [
+      "Bro Emmanuel"
+     ]
+    },
+    {
+     "key": "ghs",
+     "role": "Gospel Hymn & Song (GHS)",
+     "start": "09:55",
+     "end": "10:00",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "asts",
+     "role": "Adult Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Pastor Mark"
+     ]
+    },
+    {
+     "key": "ysts",
+     "role": "Youth Search The Scriptures",
+     "start": "10:00",
+     "end": "10:30",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "jcc",
+     "role": "Junior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Ekwutozia"
+     ]
+    },
+    {
+     "key": "scc",
+     "role": "Senior Children Church",
+     "start": "10:00",
+     "end": "11:30",
+     "people": [
+      "Sis Evelyn"
+     ]
+    },
+    {
+     "key": "qa",
+     "role": "STS Q&A / Summary",
+     "start": "10:30",
+     "end": "10:45",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "ip",
+     "role": "Intercessory Prayer & Offering",
+     "start": "10:45",
+     "end": "10:55",
+     "people": [
+      "Bro Tosin"
+     ]
+    },
+    {
+     "key": "ann",
+     "role": "Announcement",
+     "start": "10:55",
+     "end": "11:00",
+     "people": [
+      "Bro Jason"
+     ]
+    },
+    {
+     "key": "br",
+     "role": "Bible Reading",
+     "start": "11:00",
+     "end": "11:10",
+     "people": [
+      "Michelle"
+     ]
+    },
+    {
+     "key": "pw",
+     "role": "Praise Worship",
+     "start": "11:10",
+     "end": "11:40",
+     "people": [
+      "Choir"
+     ]
+    },
+    {
+     "key": "ser",
+     "role": "Sermon",
+     "start": "11:40",
+     "end": "12:10",
+     "people": [
+      "Pastor Yemi"
+     ]
+    },
+    {
+     "key": "cp",
+     "role": "Closing Prayer",
+     "start": "12:10",
+     "end": "12:30",
+     "people": [
+      "Pastor Yemi"
+     ]
+    }
+   ],
+   "info": {
+    "hymn": "GHS 48 ’Tis So Sweet to Trust in Jesus",
+    "sts": "L-186 Ruth’s Piety and Industry",
+    "stsText": "Ruth 2:1-23"
+   },
+   "status": "rota"
+  },
+  {
+   "date": "2027-12-26",
+   "kind": "sunday",
+   "place": "Brussels",
+   "title": "Sunday Worship Service",
+   "occasion": "Sunday after Christmas; December Retreat",
+   "notes": [
+    "December retreat (separate programme)"
+   ],
+   "slots": [],
+   "info": {
+    "hymn": "",
+    "sts": "December Retreat (separate programme; no sermon or STS)",
+    "stsText": ""
+   },
+   "status": "none"
+  }
+ ]
+}
