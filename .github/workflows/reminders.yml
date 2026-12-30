@@ -1,0 +1,27 @@
+name: Duty reminders
+on:
+  schedule:
+    - cron: "0 7 * * *"   # every day at 07:00 UTC (08:00/09:00 in Brussels)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only list who would be emailed (no emails sent)"
+        type: boolean
+        default: true
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Send reminders
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          WORKER_EMAILS: ${{ secrets.WORKER_EMAILS }}
+          COORDINATOR_EMAIL: ${{ secrets.COORDINATOR_EMAIL }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
+        run: python reminders.py
